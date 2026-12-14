@@ -1,0 +1,13 @@
+Using your Project 2 webpages, I want you to modify some of the HTML contents using JavaScript 
+principles that you have recently learned.
+
+Your submission needs to include the following items:
+
+Script Tags
+Prompts & Alerts
+JavaScript must create 5 new elements
+2 of these elements much come from a user prompt
+Significantly change the styling of your webpage using JavaScript
+Include 2 new functions in JavaScript that modify your HTML Code
+Your code must use the "This" tag for modifying parameters
+Use onclick methods as well as keydown or keyup methods
